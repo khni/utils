@@ -1,0 +1,536 @@
+{
+  "metadata": {
+    "toolPackage": "@microsoft/api-extractor",
+    "toolVersion": "7.55.0",
+    "schemaVersion": 1011,
+    "oldestForwardsCompatibleVersion": 1001,
+    "tsdocConfig": {
+      "$schema": "https://developer.microsoft.com/json-schemas/tsdoc/v0/tsdoc.schema.json",
+      "noStandardTags": true,
+      "tagDefinitions": [
+        {
+          "tagName": "@alpha",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@beta",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@defaultValue",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@decorator",
+          "syntaxKind": "block",
+          "allowMultiple": true
+        },
+        {
+          "tagName": "@deprecated",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@eventProperty",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@example",
+          "syntaxKind": "block",
+          "allowMultiple": true
+        },
+        {
+          "tagName": "@experimental",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@inheritDoc",
+          "syntaxKind": "inline"
+        },
+        {
+          "tagName": "@internal",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@label",
+          "syntaxKind": "inline"
+        },
+        {
+          "tagName": "@link",
+          "syntaxKind": "inline",
+          "allowMultiple": true
+        },
+        {
+          "tagName": "@override",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@packageDocumentation",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@param",
+          "syntaxKind": "block",
+          "allowMultiple": true
+        },
+        {
+          "tagName": "@privateRemarks",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@public",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@readonly",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@remarks",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@returns",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@sealed",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@see",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@throws",
+          "syntaxKind": "block",
+          "allowMultiple": true
+        },
+        {
+          "tagName": "@typeParam",
+          "syntaxKind": "block",
+          "allowMultiple": true
+        },
+        {
+          "tagName": "@virtual",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@jsx",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@jsxRuntime",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@jsxFrag",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@jsxImportSource",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@betaDocumentation",
+          "syntaxKind": "modifier"
+        },
+        {
+          "tagName": "@internalRemarks",
+          "syntaxKind": "block"
+        },
+        {
+          "tagName": "@preapproved",
+          "syntaxKind": "modifier"
+        }
+      ],
+      "supportForTags": {
+        "@alpha": true,
+        "@beta": true,
+        "@defaultValue": true,
+        "@decorator": true,
+        "@deprecated": true,
+        "@eventProperty": true,
+        "@example": true,
+        "@experimental": true,
+        "@inheritDoc": true,
+        "@internal": true,
+        "@label": true,
+        "@link": true,
+        "@override": true,
+        "@packageDocumentation": true,
+        "@param": true,
+        "@privateRemarks": true,
+        "@public": true,
+        "@readonly": true,
+        "@remarks": true,
+        "@returns": true,
+        "@sealed": true,
+        "@see": true,
+        "@throws": true,
+        "@typeParam": true,
+        "@virtual": true,
+        "@betaDocumentation": true,
+        "@internalRemarks": true,
+        "@preapproved": true
+      },
+      "reportUnsupportedHtmlElements": false
+    }
+  },
+  "kind": "Package",
+  "canonicalReference": "@khni/utils!",
+  "docComment": "",
+  "name": "@khni/utils",
+  "preserveMemberOrder": false,
+  "members": [
+    {
+      "kind": "EntryPoint",
+      "canonicalReference": "@khni/utils!",
+      "name": "",
+      "preserveMemberOrder": false,
+      "members": [
+        {
+          "kind": "Function",
+          "canonicalReference": "@khni/utils!createConfig:function(1)",
+          "docComment": "/**\n * Creates a type-safe configuration manager with initialization tracking. Provides setter and getter methods for configuration objects with optional logging.\n *\n * @param name - The name of the configuration for logging purposes\n *\n * @typeParam T - The type of the configuration object\n *\n * @returns An object with set and get methods for configuration management\n *\n * @example\n * ```typescript\n * interface DatabaseConfig {\n *   host: string;\n *   port: number;\n *   logger?: { info: (msg: string) => void };\n * }\n *\n * const dbConfig = createConfig<DatabaseConfig>(\"Database\");\n *\n * // Set the configuration\n * dbConfig.set({\n *   host: \"localhost\",\n *   port: 5432,\n *   logger: console\n * });\n *\n * // Get the configuration\n * const config = dbConfig.get();\n * ```\n *\n * @public\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export declare function createConfig<T extends "
+            },
+            {
+              "kind": "Content",
+              "text": "object"
+            },
+            {
+              "kind": "Content",
+              "text": ">(name: "
+            },
+            {
+              "kind": "Content",
+              "text": "string"
+            },
+            {
+              "kind": "Content",
+              "text": "): "
+            },
+            {
+              "kind": "Content",
+              "text": "{\n    set: (options: T) => void;\n    get: () => T;\n}"
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "src/create-config.ts",
+          "returnTypeTokenRange": {
+            "startIndex": 5,
+            "endIndex": 6
+          },
+          "releaseTag": "Public",
+          "overloadIndex": 1,
+          "parameters": [
+            {
+              "parameterName": "name",
+              "parameterTypeTokenRange": {
+                "startIndex": 3,
+                "endIndex": 4
+              },
+              "isOptional": false
+            }
+          ],
+          "typeParameters": [
+            {
+              "typeParameterName": "T",
+              "constraintTokenRange": {
+                "startIndex": 1,
+                "endIndex": 2
+              },
+              "defaultTypeTokenRange": {
+                "startIndex": 0,
+                "endIndex": 0
+              }
+            }
+          ],
+          "name": "createConfig"
+        },
+        {
+          "kind": "Function",
+          "canonicalReference": "@khni/utils!generateExpiredDate:function(1)",
+          "docComment": "/**\n * Generates an expired date based on the given time string. Calculates a future date by adding the specified time duration to the current time.\n *\n * @param timeString - A string in the format `${number}${TimeUnit}` (e.g., \"10m\", \"7d\", \"60s\", \"1000ms\")\n *\n * @returns A Date object representing the expiration time\n *\n * @throws\n *\n * {Error} If the time string format is invalid or uses unsupported time units\n *\n * @example\n * ```typescript\n * // Get a date 10 minutes from now\n * const expiry = generateExpiredDate(\"10m\");\n *\n * // Get a date 7 days from now\n * const weekFromNow = generateExpiredDate(\"7d\");\n *\n * // Get a date 30 seconds from now\n * const soon = generateExpiredDate(\"30s\");\n * ```\n *\n * @public\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export declare function generateExpiredDate(timeString: "
+            },
+            {
+              "kind": "Reference",
+              "text": "ValidTimeString",
+              "canonicalReference": "@khni/utils!ValidTimeString:type"
+            },
+            {
+              "kind": "Content",
+              "text": "): "
+            },
+            {
+              "kind": "Reference",
+              "text": "Date",
+              "canonicalReference": "!Date:interface"
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "src/generate-expired-date.ts",
+          "returnTypeTokenRange": {
+            "startIndex": 3,
+            "endIndex": 4
+          },
+          "releaseTag": "Public",
+          "overloadIndex": 1,
+          "parameters": [
+            {
+              "parameterName": "timeString",
+              "parameterTypeTokenRange": {
+                "startIndex": 1,
+                "endIndex": 2
+              },
+              "isOptional": false
+            }
+          ],
+          "name": "generateExpiredDate"
+        },
+        {
+          "kind": "Function",
+          "canonicalReference": "@khni/utils!generateRandomNumber:function(1)",
+          "docComment": "/**\n * Generates a random integer between the specified minimum and maximum values (inclusive). Uses cryptographically strong random number generation when available.\n *\n * @param min - The minimum value of the range (inclusive)\n *\n * @param max - The maximum value of the range (inclusive)\n *\n * @returns A random integer between min and max (inclusive)\n *\n * @throws\n *\n * {Error} If min is greater than max\n *\n * @example\n * ```typescript\n * // Returns a random number between 1 and 10\n * const diceRoll = generateRandomNumber(1, 10);\n *\n * // Returns a random number between 202305 and 959595\n * const largeRandom = generateRandomNumber(202305, 959595);\n * ```\n *\n * @public\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export declare function generateRandomNumber(min: "
+            },
+            {
+              "kind": "Content",
+              "text": "number"
+            },
+            {
+              "kind": "Content",
+              "text": ", max: "
+            },
+            {
+              "kind": "Content",
+              "text": "number"
+            },
+            {
+              "kind": "Content",
+              "text": "): "
+            },
+            {
+              "kind": "Content",
+              "text": "number"
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "src/generate-random-integer.ts",
+          "returnTypeTokenRange": {
+            "startIndex": 5,
+            "endIndex": 6
+          },
+          "releaseTag": "Public",
+          "overloadIndex": 1,
+          "parameters": [
+            {
+              "parameterName": "min",
+              "parameterTypeTokenRange": {
+                "startIndex": 1,
+                "endIndex": 2
+              },
+              "isOptional": false
+            },
+            {
+              "parameterName": "max",
+              "parameterTypeTokenRange": {
+                "startIndex": 3,
+                "endIndex": 4
+              },
+              "isOptional": false
+            }
+          ],
+          "name": "generateRandomNumber"
+        },
+        {
+          "kind": "Function",
+          "canonicalReference": "@khni/utils!getSafeNumberFromEnv:function(1)",
+          "docComment": "/**\n * Safely parses a number from an environment variable. Returns the parsed number if valid, otherwise returns the fallback value.\n *\n * @param key - The name of the environment variable\n *\n * @param fallback - The default number to use if the env var is not set or is not a valid number\n *\n * @returns A valid number from the environment variable or the fallback\n *\n * @example\n * ```typescript\n * // Read PORT from environment, default to 3000\n * const port = getSafeNumberFromEnv(\"PORT\", 3000);\n *\n * // Read MAX_CONNECTIONS from environment, default to 100\n * const maxConnections = getSafeNumberFromEnv(\"MAX_CONNECTIONS\", 100);\n * ```\n *\n * @public\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export declare function getSafeNumberFromEnv(key: "
+            },
+            {
+              "kind": "Content",
+              "text": "string"
+            },
+            {
+              "kind": "Content",
+              "text": ", fallback: "
+            },
+            {
+              "kind": "Content",
+              "text": "number"
+            },
+            {
+              "kind": "Content",
+              "text": "): "
+            },
+            {
+              "kind": "Content",
+              "text": "number"
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "src/parse-safe-env-number.ts",
+          "returnTypeTokenRange": {
+            "startIndex": 5,
+            "endIndex": 6
+          },
+          "releaseTag": "Public",
+          "overloadIndex": 1,
+          "parameters": [
+            {
+              "parameterName": "key",
+              "parameterTypeTokenRange": {
+                "startIndex": 1,
+                "endIndex": 2
+              },
+              "isOptional": false
+            },
+            {
+              "parameterName": "fallback",
+              "parameterTypeTokenRange": {
+                "startIndex": 3,
+                "endIndex": 4
+              },
+              "isOptional": false
+            }
+          ],
+          "name": "getSafeNumberFromEnv"
+        },
+        {
+          "kind": "Function",
+          "canonicalReference": "@khni/utils!parseTimeString:function(1)",
+          "docComment": "/**\n * Parses a time string into its numeric value and human-readable unit. Useful for generating user-friendly time descriptions.\n *\n * @param input - A valid time string in the format `${number}${TimeUnit}`\n *\n * @returns An object containing the numeric value and properly pluralized unit name\n *\n * @throws\n *\n * {Error} If the time string format is invalid\n *\n * @example\n * ```typescript\n * // Returns { timeValue: 10, timeUnit: \"minutes\" }\n * const result1 = parseTimeString(\"10m\");\n *\n * // Returns { timeValue: 1, timeUnit: \"hour\" }\n * const result2 = parseTimeString(\"1h\");\n *\n * // Returns { timeValue: 500, timeUnit: \"milliseconds\" }\n * const result3 = parseTimeString(\"500ms\");\n * ```\n *\n * @public\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export declare function parseTimeString(input: "
+            },
+            {
+              "kind": "Reference",
+              "text": "ValidTimeString",
+              "canonicalReference": "@khni/utils!~ValidTimeString_2:type"
+            },
+            {
+              "kind": "Content",
+              "text": "): "
+            },
+            {
+              "kind": "Content",
+              "text": "{\n    timeValue: number;\n    timeUnit: string;\n}"
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "src/parse-time-string.ts",
+          "returnTypeTokenRange": {
+            "startIndex": 3,
+            "endIndex": 4
+          },
+          "releaseTag": "Public",
+          "overloadIndex": 1,
+          "parameters": [
+            {
+              "parameterName": "input",
+              "parameterTypeTokenRange": {
+                "startIndex": 1,
+                "endIndex": 2
+              },
+              "isOptional": false
+            }
+          ],
+          "name": "parseTimeString"
+        },
+        {
+          "kind": "TypeAlias",
+          "canonicalReference": "@khni/utils!TimeUnit:type",
+          "docComment": "/**\n * Supported time units for time string formatting.\n *\n * @public\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export type TimeUnit = "
+            },
+            {
+              "kind": "Content",
+              "text": "\"ms\" | \"s\" | \"m\" | \"h\" | \"d\""
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "src/generate-expired-date.ts",
+          "releaseTag": "Public",
+          "name": "TimeUnit",
+          "typeTokenRange": {
+            "startIndex": 1,
+            "endIndex": 2
+          }
+        },
+        {
+          "kind": "TypeAlias",
+          "canonicalReference": "@khni/utils!ValidTimeString:type",
+          "docComment": "/**\n * A valid time string in the format: number followed by time unit. Examples: \"10m\", \"1h\", \"7d\", \"30s\", \"500ms\"\n *\n * @public\n */\n",
+          "excerptTokens": [
+            {
+              "kind": "Content",
+              "text": "export type ValidTimeString = "
+            },
+            {
+              "kind": "Content",
+              "text": "`${number}${"
+            },
+            {
+              "kind": "Reference",
+              "text": "TimeUnit",
+              "canonicalReference": "@khni/utils!TimeUnit:type"
+            },
+            {
+              "kind": "Content",
+              "text": "}`"
+            },
+            {
+              "kind": "Content",
+              "text": ";"
+            }
+          ],
+          "fileUrlPath": "src/generate-expired-date.ts",
+          "releaseTag": "Public",
+          "name": "ValidTimeString",
+          "typeTokenRange": {
+            "startIndex": 1,
+            "endIndex": 4
+          }
+        }
+      ]
+    }
+  ]
+}
